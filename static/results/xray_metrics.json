@@ -1,0 +1,94 @@
+{
+ "modality": "xray",
+ "labels": [
+  "blur",
+  "exposure",
+  "position",
+  "cutoff",
+  "artefact"
+ ],
+ "n_samples": 10750,
+ "n_patients": 712,
+ "split": {
+  "train_samples": 8100,
+  "test_samples": 2650,
+  "train_patients": 534,
+  "test_patients": 178
+ },
+ "evaluation": "25% of patients held out",
+ "defects": "simulated on real scans",
+ "comparison": {
+  "Logistic Regression": {
+   "macro_f1": 0.8527186573449457,
+   "macro_auroc": 0.9729198569057969,
+   "gate_accuracy": 0.9
+  },
+  "Random Forest": {
+   "macro_f1": 0.8584760738438806,
+   "macro_auroc": 0.9720173638943133,
+   "gate_accuracy": 0.9173584905660377
+  },
+  "MLP neural network": {
+   "macro_f1": 0.9041953884681313,
+   "macro_auroc": 0.9844232337366045,
+   "gate_accuracy": 0.9316981132075471
+  }
+ },
+ "per_label": {
+  "blur": {
+   "accuracy": 0.9849056603773585,
+   "precision": 0.9701195219123506,
+   "recall": 0.951171875,
+   "f1": 0.960552268244576,
+   "auroc": 0.99782214686623,
+   "positives": 512
+  },
+  "exposure": {
+   "accuracy": 0.9845283018867924,
+   "precision": 0.9865384615384616,
+   "recall": 0.9378427787934186,
+   "f1": 0.9615745079662605,
+   "auroc": 0.9985447793306506,
+   "positives": 547
+  },
+  "position": {
+   "accuracy": 0.9532075471698114,
+   "precision": 0.9524886877828054,
+   "recall": 0.8034351145038168,
+   "f1": 0.8716356107660456,
+   "auroc": 0.977887370469577,
+   "positives": 524
+  },
+  "cutoff": {
+   "accuracy": 0.9550943396226416,
+   "precision": 0.8745454545454545,
+   "recall": 0.9058380414312618,
+   "f1": 0.8899167437557817,
+   "auroc": 0.9808058912769321,
+   "positives": 531
+  },
+  "artefact": {
+   "accuracy": 0.9354716981132075,
+   "precision": 0.8543689320388349,
+   "recall": 0.8208955223880597,
+   "f1": 0.8372978116079924,
+   "auroc": 0.9670559807396321,
+   "positives": 536
+  },
+  "macro": {
+   "accuracy": 0.9626415094339622,
+   "precision": 0.9276122115635814,
+   "recall": 0.8838366664233114,
+   "f1": 0.9041953884681313,
+   "auroc": 0.9844232337366045
+  }
+ },
+ "gate": {
+  "accuracy": 0.9316981132075471,
+  "precision": 0.9627684964200477,
+  "recall": 0.9514150943396227,
+  "good_passed": 0.8528301886792453,
+  "n": 2650,
+  "n_bad": 2120
+ }
+}

@@ -1,0 +1,12 @@
+# PB86 AI Medical Image Technical Quality Assessment Requirements
+streamlit>=1.30.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+scikit-image>=0.22.0
+pillow>=9.5.0
+matplotlib>=3.7.0
+torch>=2.0.0
+pydicom>=2.4.0
+reportlab>=4.0.0
+
